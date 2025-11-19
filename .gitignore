@@ -1,0 +1,109 @@
+node_modules
+
+# =====================================================
+# RUST / ANCHOR
+# =====================================================
+
+# Cargo build artifacts
+target/
+**/target/
+
+# Anchor build output
+anchor/target/
+programs/**/target/
+.program-id       # Anchor auto-generated IDs
+
+# Anchor IDL + TS client build output
+**/idl/
+**/target/idl/
+**/generated/
+**/target/types/
+**/target/javascript/
+**/target/sbf-solana-solana/
+**/app/idl/
+**/app/generated/
+
+# Anchor logs
+*.log
+*.out
+
+# Solana keypairs
+*.json
+*.key
+*.pem
+*.p12
+**/id.json             # local wallet
+**/test-ledger/        # local validator
+
+# =====================================================
+# NODE / NEXT / FRONTEND
+# =====================================================
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+out/
+dist/
+build/
+
+# Vite / Vitest
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment
+.env
+.env.*    # ALL env files
+
+# =====================================================
+# OS FILES
+# =====================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*.swp
+*.swo
+
+# =====================================================
+# EDITOR FILES
+# =====================================================
+
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+
+# =====================================================
+# MISC
+# =====================================================
+
+# Temporary files
+*.tmp
+*.temp
+
+# Typescript output if applicable
+*.d.ts
